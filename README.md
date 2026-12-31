@@ -27,8 +27,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: https://github.com/jayatrisatnurkar-boop/qr-code-component
-- Live Site URL: https://jayatrisatnurkar-boop.github.io/qr-code-component/
+- Solution URL: https://github.com/jayatrisatnurkar-boop/blog_card-component
+- Live Site URL: https://jayatrisatnurkar-boop.github.io/blog_card-component/
 
 ## My process
 
